@@ -1,0 +1,19 @@
+{
+  "gameId": "genshin",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "teams": [
+    {
+      "teamTemplateId": "genshin_pyro_reaction_seed",
+      "gameId": "genshin",
+      "displayName": "Pyro Reaction Core",
+      "characterIds": ["xiangling", "nahida"],
+      "requiredRoles": ["off-field dps", "support", "healer", "driver"],
+      "synergyTags": ["pyro", "dendro", "reaction", "off-field"],
+      "contentModes": ["general", "abyss"],
+      "notes": ["Seed template only; fill remaining slots by role and account availability."]
+    }
+  ]
+}

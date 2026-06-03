@@ -1,0 +1,47 @@
+{
+  "gameId": "wuthering_waves",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "builds": [
+    {
+      "buildId": "rover_spectro_damage_seed",
+      "gameId": "wuthering_waves",
+      "characterId": "rover_spectro",
+      "role": "damage dealer",
+      "recommendationStatus": "experimental",
+      "patchVersion": "seed",
+      "sourceType": "seed",
+      "lastUpdated": "2026-05-03",
+      "recommendedEquipmentIds": ["emerald_of_genesis"],
+      "alternativeEquipmentIds": ["lunar_cutter"],
+      "recommendedGearSetIds": ["celestial_light"],
+      "mainStatPriority": ["Crit", "Spectro Damage", "Attack"],
+      "subStatPriority": ["Crit Rate", "Crit Damage", "Attack", "Energy"],
+      "skillPriority": ["Resonance Liberation", "Resonance Skill", "Forte Circuit"],
+      "teamTemplateIds": ["wuthering_waves_spectro_core_seed"],
+      "explanationKeyPoints": ["Spectro damage", "Quick-swap value", "Crit scaling"],
+      "warnings": ["Seed build requires review."]
+    },
+    {
+      "buildId": "baizhi_healer_seed",
+      "gameId": "wuthering_waves",
+      "characterId": "baizhi",
+      "role": "healer",
+      "recommendationStatus": "needs_review",
+      "patchVersion": "seed",
+      "sourceType": "seed",
+      "lastUpdated": "2026-05-03",
+      "recommendedEquipmentIds": ["variation"],
+      "alternativeEquipmentIds": [],
+      "recommendedGearSetIds": ["rejuvenating_glow"],
+      "mainStatPriority": ["Healing Bonus", "Energy", "Attack"],
+      "subStatPriority": ["Energy", "Attack", "Survivability"],
+      "skillPriority": ["Resonance Skill", "Resonance Liberation", "Forte Circuit"],
+      "teamTemplateIds": ["wuthering_waves_spectro_core_seed"],
+      "explanationKeyPoints": ["Healing uptime", "Team sustain", "Low-cost support setup"],
+      "warnings": ["Seed build is not official."]
+    }
+  ]
+}

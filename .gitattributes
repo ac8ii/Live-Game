@@ -1,0 +1,76 @@
+* text=auto
+*.cpp text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+*.c text eol=lf
+*.cc text eol=lf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+*.qss text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+/build export-ignore
+/build-* export-ignore
+/cmake-build-* export-ignore
+/out export-ignore
+/dist export-ignore
+/package export-ignore
+/packages export-ignore
+/_CPack_Packages export-ignore
+/diagnostics export-ignore
+/scratch export-ignore
+/logs export-ignore
+/CMakeFiles export-ignore
+/CMakeCache.txt export-ignore
+/cmake_install.cmake export-ignore
+/compile_commands.json export-ignore
+/install_manifest.txt export-ignore
+/.cmake export-ignore
+/.qtcreator export-ignore
+/.qtc_clangd export-ignore
+/.vscode export-ignore
+/.vs export-ignore
+/.idea export-ignore
+/CMakeUserPresets.json export-ignore
+/LiveGame-*-source.zip export-ignore
+/*.user export-ignore
+/*.user.* export-ignore
+/*.suo export-ignore
+/*.opensdf export-ignore
+/*.sdf export-ignore
+/*.VC.db export-ignore
+/*.VC.VC.opendb export-ignore
+/*.obj export-ignore
+/*.pdb export-ignore
+/*.ilk export-ignore
+/*.idb export-ignore
+/*.ipdb export-ignore
+/*.iobj export-ignore
+/*.lib export-ignore
+/*.exp export-ignore
+/*.exe export-ignore
+/*.dll export-ignore
+/*.manifest export-ignore
+/*.res export-ignore
+/*.log export-ignore
+/*.tmp export-ignore
+/tmp_*.txt export-ignore
+/temp_*.txt export-ignore
+/.env export-ignore
+/.env.* export-ignore
+/local.ini export-ignore
+/config/local.ini export-ignore
+/config/*.local.* export-ignore
+/config/*.secret.ini export-ignore
+/config/secrets.* export-ignore
+/secrets.* export-ignore
+/*.key export-ignore
+/*.pem export-ignore
+/*.pfx export-ignore
+/*.png export-ignore
+/*.jpg export-ignore
+/*.jpeg export-ignore
+/*.webp export-ignore
+/*.bmp export-ignore

@@ -1,0 +1,35 @@
+{
+  "gameId": "wuthering_waves",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "characters": [
+    {
+      "characterId": "rover_spectro",
+      "gameId": "wuthering_waves",
+      "displayName": "Rover (Spectro)",
+      "rarity": 5,
+      "elementOrAttribute": "Spectro",
+      "weaponOrClass": "Sword",
+      "factionOrRegion": "Unknown",
+      "roles": ["damage dealer", "quick swap"],
+      "tags": ["spectro", "sword", "quick swap", "damage"],
+      "releasePatch": "1.0",
+      "dataStatus": "seed"
+    },
+    {
+      "characterId": "baizhi",
+      "gameId": "wuthering_waves",
+      "displayName": "Baizhi",
+      "rarity": 4,
+      "elementOrAttribute": "Glacio",
+      "weaponOrClass": "Rectifier",
+      "factionOrRegion": "Jinzhou",
+      "roles": ["healer", "support"],
+      "tags": ["glacio", "healer", "support", "rectifier"],
+      "releasePatch": "1.0",
+      "dataStatus": "seed"
+    }
+  ]
+}

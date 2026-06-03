@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "entries": [
+    { "source": "HP", "target": "HP", "aliases": [], "preserve_source": true, "whole_word": true, "match_mode": "strict" },
+    { "source": "MP", "target": "MP", "aliases": [], "preserve_source": true, "whole_word": true, "match_mode": "strict" },
+    { "source": "XP", "target": "XP", "aliases": [], "preserve_source": true, "whole_word": true, "match_mode": "strict" },
+    { "source": "DPS", "target": "DPS", "aliases": [], "preserve_source": true, "whole_word": true, "match_mode": "strict" },
+    { "source": "NPC", "target": "شخصية غير لاعبة", "aliases": ["non-player character"], "preserve_source": false, "whole_word": true, "match_mode": "strict" },
+    { "source": "cooldown", "target": "فترة التهدئة", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "strict" },
+    { "source": "nerf", "target": "إضعاف", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "strict" },
+    { "source": "aggro", "target": "الاستهداف", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "strict" },
+    { "source": "respawn", "target": "إعادة الظهور", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "strict" },
+    { "source": "checkpoint", "target": "نقطة الحفظ", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "strict" },
+    { "source": "level up", "target": "ارتقاء مستوى", "aliases": ["level-up"], "preserve_source": false, "whole_word": false, "match_mode": "strict" },
+    { "source": "final boss", "target": "الزعيم النهائي", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "strict" },
+    { "source": "main quest", "target": "المهمة الرئيسية", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "strict" },
+    { "source": "side quest", "target": "المهمة الجانبية", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "strict" },
+    { "source": "boss", "target": "الزعيم", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "contextual", "context_keywords": ["raid", "dungeon", "phase", "fight", "hp", "damage", "quest"] },
+    { "source": "loot", "target": "الغنائم", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "contextual", "context_keywords": ["boss", "raid", "drop", "chest", "inventory", "rare", "reward"] },
+    { "source": "quest", "target": "المهمة", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "contextual", "context_keywords": ["accept", "complete", "objective", "reward", "marker", "npc", "log"] },
+    { "source": "skill", "target": "المهارة", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "contextual", "context_keywords": ["cooldown", "unlock", "slot", "tree", "cast", "combo", "damage", "ability"] },
+    { "source": "ability", "target": "القدرة", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "contextual", "context_keywords": ["cooldown", "unlock", "slot", "cast", "ultimate", "skill"] },
+    { "source": "buff", "target": "تعزيز", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "contextual", "context_keywords": ["cast", "apply", "duration", "stack", "party", "tank", "healer", "debuff"] },
+    { "source": "party", "target": "الفريق", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "contextual", "context_keywords": ["join", "member", "raid", "dungeon", "boss", "tank", "healer", "wipe"] },
+    { "source": "raid", "target": "الغارة", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "contextual", "context_keywords": ["party", "dungeon", "boss", "loot", "tank", "healer", "wipe"] },
+    { "source": "tank", "target": "المدافع", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "contextual", "context_keywords": ["boss", "aggro", "party", "raid", "healer", "damage", "frontline"] },
+    { "source": "healer", "target": "المعالج", "aliases": [], "preserve_source": false, "whole_word": true, "match_mode": "contextual", "context_keywords": ["tank", "party", "raid", "mana", "buff", "support"] }
+  ]
+}

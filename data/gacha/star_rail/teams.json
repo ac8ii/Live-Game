@@ -1,0 +1,19 @@
+{
+  "gameId": "star_rail",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "teams": [
+    {
+      "teamTemplateId": "star_rail_beginner_sustain_seed",
+      "gameId": "star_rail",
+      "displayName": "Beginner Sustain Core",
+      "characterIds": ["march_7th", "tingyun"],
+      "requiredRoles": ["sustain", "support", "damage dealer", "flex"],
+      "synergyTags": ["shield", "support", "beginner"],
+      "contentModes": ["general", "memory"],
+      "notes": ["Seed template only; add damage dealers based on account ownership."]
+    }
+  ]
+}

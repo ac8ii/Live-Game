@@ -1,0 +1,39 @@
+{
+  "gameId": "star_rail",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "equipment": [
+    {
+      "equipmentId": "moment_of_victory",
+      "gameId": "star_rail",
+      "displayName": "Moment of Victory",
+      "equipmentType": "Light Cone",
+      "rarity": 5,
+      "compatibleTags": ["preservation", "shield", "premium"],
+      "statTags": ["defense", "effect hit rate", "premium"],
+      "premium": true
+    },
+    {
+      "equipmentId": "defense",
+      "gameId": "star_rail",
+      "displayName": "Defense",
+      "equipmentType": "Light Cone",
+      "rarity": 3,
+      "compatibleTags": ["preservation", "beginner", "f2p"],
+      "statTags": ["defense", "non_premium"],
+      "premium": false
+    },
+    {
+      "equipmentId": "meshing_cogs",
+      "gameId": "star_rail",
+      "displayName": "Meshing Cogs",
+      "equipmentType": "Light Cone",
+      "rarity": 3,
+      "compatibleTags": ["harmony", "support", "f2p"],
+      "statTags": ["energy", "non_premium"],
+      "premium": false
+    }
+  ]
+}

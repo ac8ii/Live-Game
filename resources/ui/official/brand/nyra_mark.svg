@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="halo" x1="28" y1="18" x2="101" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#675CFF"/>
+      <stop offset="1" stop-color="#3FCB8E"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(64 61) rotate(90) scale(47)">
+      <stop stop-color="#232C3C"/>
+      <stop offset="1" stop-color="#151922"/>
+    </radialGradient>
+  </defs>
+  <circle cx="64" cy="64" r="54" fill="url(#core)"/>
+  <circle cx="64" cy="64" r="55.5" stroke="url(#halo)" stroke-width="5" stroke-opacity="0.75"/>
+  <path d="M35 70c3.4-15.4 14.6-26 29-26s25.6 10.6 29 26c-7.3 12.2-17 18.3-29 18.3S42.3 82.2 35 70Z" fill="#1B2230" stroke="#5C6D8C" stroke-width="3"/>
+  <path d="M46 66c5.2-5.4 11.2-8.1 18-8.1S76.8 60.6 82 66c-4.9 4.2-10.9 6.3-18 6.3S50.9 70.2 46 66Z" fill="#0F1115"/>
+  <circle cx="54" cy="65" r="4" fill="#675CFF"/>
+  <circle cx="74" cy="65" r="4" fill="#3FCB8E"/>
+  <path d="M51 38l7 10M77 38l-7 10" stroke="#B6C0CF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M55 83c5.7 3.2 12.3 3.2 18 0" stroke="#B6C0CF" stroke-width="3" stroke-linecap="round"/>
+</svg>

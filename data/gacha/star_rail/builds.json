@@ -1,0 +1,47 @@
+{
+  "gameId": "star_rail",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "builds": [
+    {
+      "buildId": "march_7th_sustain_seed",
+      "gameId": "star_rail",
+      "characterId": "march_7th",
+      "role": "sustain",
+      "recommendationStatus": "experimental",
+      "patchVersion": "seed",
+      "sourceType": "seed",
+      "lastUpdated": "2026-05-03",
+      "recommendedEquipmentIds": ["moment_of_victory"],
+      "alternativeEquipmentIds": ["defense"],
+      "recommendedGearSetIds": ["knight_of_purity_palace"],
+      "mainStatPriority": ["Defense", "Speed", "Defense"],
+      "subStatPriority": ["Defense", "Speed", "Effect Resistance"],
+      "skillPriority": ["Skill", "Ultimate", "Basic Attack"],
+      "teamTemplateIds": ["star_rail_beginner_sustain_seed"],
+      "explanationKeyPoints": ["Shield uptime", "Beginner sustain", "Defense scaling"],
+      "warnings": ["Seed build requires review."]
+    },
+    {
+      "buildId": "tingyun_support_seed",
+      "gameId": "star_rail",
+      "characterId": "tingyun",
+      "role": "support",
+      "recommendationStatus": "needs_review",
+      "patchVersion": "seed",
+      "sourceType": "seed",
+      "lastUpdated": "2026-05-03",
+      "recommendedEquipmentIds": ["meshing_cogs"],
+      "alternativeEquipmentIds": [],
+      "recommendedGearSetIds": ["messenger_traversing_hackerspace"],
+      "mainStatPriority": ["Attack", "Speed", "Energy Regeneration"],
+      "subStatPriority": ["Speed", "Attack", "Survivability"],
+      "skillPriority": ["Skill", "Ultimate", "Talent"],
+      "teamTemplateIds": ["star_rail_beginner_sustain_seed"],
+      "explanationKeyPoints": ["Energy support", "Attack buffing", "Low-cost setup"],
+      "warnings": ["Seed build is not official."]
+    }
+  ]
+}

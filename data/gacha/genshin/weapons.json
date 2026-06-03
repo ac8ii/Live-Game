@@ -1,0 +1,39 @@
+{
+  "gameId": "genshin",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "weapons": [
+    {
+      "equipmentId": "engulfing_lightning",
+      "gameId": "genshin",
+      "displayName": "Engulfing Lightning",
+      "equipmentType": "Polearm",
+      "rarity": 5,
+      "compatibleTags": ["polearm", "burst", "premium"],
+      "statTags": ["energy recharge", "attack", "premium"],
+      "premium": true
+    },
+    {
+      "equipmentId": "the_catch",
+      "gameId": "genshin",
+      "displayName": "The Catch",
+      "equipmentType": "Polearm",
+      "rarity": 4,
+      "compatibleTags": ["polearm", "burst", "f2p"],
+      "statTags": ["energy recharge", "crit rate", "non_premium"],
+      "premium": false
+    },
+    {
+      "equipmentId": "sacrificial_fragments",
+      "gameId": "genshin",
+      "displayName": "Sacrificial Fragments",
+      "equipmentType": "Catalyst",
+      "rarity": 4,
+      "compatibleTags": ["catalyst", "support", "f2p"],
+      "statTags": ["elemental mastery", "non_premium"],
+      "premium": false
+    }
+  ]
+}

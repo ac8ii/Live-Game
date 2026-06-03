@@ -1,0 +1,35 @@
+{
+  "gameId": "star_rail",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "characters": [
+    {
+      "characterId": "march_7th",
+      "gameId": "star_rail",
+      "displayName": "March 7th",
+      "rarity": 4,
+      "elementOrAttribute": "Ice",
+      "weaponOrClass": "Preservation",
+      "factionOrRegion": "Astral Express",
+      "roles": ["sustain", "shielder"],
+      "tags": ["ice", "shield", "preservation", "beginner"],
+      "releasePatch": "1.0",
+      "dataStatus": "seed"
+    },
+    {
+      "characterId": "tingyun",
+      "gameId": "star_rail",
+      "displayName": "Tingyun",
+      "rarity": 4,
+      "elementOrAttribute": "Lightning",
+      "weaponOrClass": "Harmony",
+      "factionOrRegion": "Xianzhou Luofu",
+      "roles": ["support", "buffer"],
+      "tags": ["lightning", "harmony", "attack buff", "energy"],
+      "releasePatch": "1.0",
+      "dataStatus": "seed"
+    }
+  ]
+}

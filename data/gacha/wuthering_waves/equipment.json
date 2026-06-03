@@ -1,0 +1,39 @@
+{
+  "gameId": "wuthering_waves",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "equipment": [
+    {
+      "equipmentId": "emerald_of_genesis",
+      "gameId": "wuthering_waves",
+      "displayName": "Emerald of Genesis",
+      "equipmentType": "Sword",
+      "rarity": 5,
+      "compatibleTags": ["sword", "damage", "premium"],
+      "statTags": ["crit rate", "energy", "premium"],
+      "premium": true
+    },
+    {
+      "equipmentId": "lunar_cutter",
+      "gameId": "wuthering_waves",
+      "displayName": "Lunar Cutter",
+      "equipmentType": "Sword",
+      "rarity": 4,
+      "compatibleTags": ["sword", "damage", "f2p"],
+      "statTags": ["attack", "non_premium"],
+      "premium": false
+    },
+    {
+      "equipmentId": "variation",
+      "gameId": "wuthering_waves",
+      "displayName": "Variation",
+      "equipmentType": "Rectifier",
+      "rarity": 4,
+      "compatibleTags": ["rectifier", "support", "healer"],
+      "statTags": ["energy", "non_premium"],
+      "premium": false
+    }
+  ]
+}

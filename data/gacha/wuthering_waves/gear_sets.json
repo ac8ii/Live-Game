@@ -1,0 +1,25 @@
+{
+  "gameId": "wuthering_waves",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "gearSets": [
+    {
+      "gearSetId": "celestial_light",
+      "gameId": "wuthering_waves",
+      "displayName": "Celestial Light",
+      "setType": "Sonata",
+      "effects": ["Spectro damage support", "Damage role support"],
+      "compatibleTags": ["spectro", "damage"]
+    },
+    {
+      "gearSetId": "rejuvenating_glow",
+      "gameId": "wuthering_waves",
+      "displayName": "Rejuvenating Glow",
+      "setType": "Sonata",
+      "effects": ["Healing support", "Team sustain support"],
+      "compatibleTags": ["healer", "support"]
+    }
+  ]
+}

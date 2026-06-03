@@ -1,0 +1,39 @@
+{
+  "gameId": "zzz",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "equipment": [
+    {
+      "equipmentId": "the_vault",
+      "gameId": "zzz",
+      "displayName": "The Vault",
+      "equipmentType": "W-Engine",
+      "rarity": 4,
+      "compatibleTags": ["support", "ether", "f2p"],
+      "statTags": ["energy", "non_premium"],
+      "premium": false
+    },
+    {
+      "equipmentId": "demara_battery_mark_ii",
+      "gameId": "zzz",
+      "displayName": "Demara Battery Mark II",
+      "equipmentType": "W-Engine",
+      "rarity": 4,
+      "compatibleTags": ["stun", "electric", "f2p"],
+      "statTags": ["impact", "non_premium"],
+      "premium": false
+    },
+    {
+      "equipmentId": "restrained",
+      "gameId": "zzz",
+      "displayName": "The Restrained",
+      "equipmentType": "W-Engine",
+      "rarity": 5,
+      "compatibleTags": ["stun", "premium"],
+      "statTags": ["impact", "premium"],
+      "premium": true
+    }
+  ]
+}

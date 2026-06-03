@@ -1,0 +1,47 @@
+{
+  "gameId": "genshin",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "builds": [
+    {
+      "buildId": "xiangling_burst_seed",
+      "gameId": "genshin",
+      "characterId": "xiangling",
+      "role": "off-field dps",
+      "recommendationStatus": "experimental",
+      "patchVersion": "seed",
+      "sourceType": "seed",
+      "lastUpdated": "2026-05-03",
+      "recommendedEquipmentIds": ["engulfing_lightning"],
+      "alternativeEquipmentIds": ["the_catch"],
+      "recommendedGearSetIds": ["emblem_of_severed_fate"],
+      "mainStatPriority": ["Energy Recharge", "Pyro Damage", "Crit"],
+      "subStatPriority": ["Energy Recharge", "Crit Rate", "Crit Damage", "Attack"],
+      "skillPriority": ["Burst", "Skill", "Normal Attack"],
+      "teamTemplateIds": ["genshin_pyro_reaction_seed"],
+      "explanationKeyPoints": ["Burst uptime", "Off-field damage", "Reaction support"],
+      "warnings": ["Seed build requires review against current patch meta."]
+    },
+    {
+      "buildId": "nahida_support_seed",
+      "gameId": "genshin",
+      "characterId": "nahida",
+      "role": "support",
+      "recommendationStatus": "needs_review",
+      "patchVersion": "seed",
+      "sourceType": "seed",
+      "lastUpdated": "2026-05-03",
+      "recommendedEquipmentIds": ["sacrificial_fragments"],
+      "alternativeEquipmentIds": [],
+      "recommendedGearSetIds": ["deepwood_memories"],
+      "mainStatPriority": ["Elemental Mastery", "Elemental Mastery", "Elemental Mastery"],
+      "subStatPriority": ["Elemental Mastery", "Energy Recharge", "Crit Rate"],
+      "skillPriority": ["Skill", "Burst", "Normal Attack"],
+      "teamTemplateIds": ["genshin_pyro_reaction_seed"],
+      "explanationKeyPoints": ["Dendro application", "Team support", "Elemental mastery scaling"],
+      "warnings": ["Seed build is not official."]
+    }
+  ]
+}

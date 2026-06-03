@@ -1,0 +1,19 @@
+{
+  "gameId": "wuthering_waves",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "teams": [
+    {
+      "teamTemplateId": "wuthering_waves_spectro_core_seed",
+      "gameId": "wuthering_waves",
+      "displayName": "Spectro Starter Core",
+      "characterIds": ["rover_spectro", "baizhi"],
+      "requiredRoles": ["damage dealer", "healer", "support"],
+      "synergyTags": ["spectro", "healer", "quick swap"],
+      "contentModes": ["general", "tower"],
+      "notes": ["Seed template only; fill final slot by available support or sub damage role."]
+    }
+  ]
+}

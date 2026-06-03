@@ -1,0 +1,410 @@
+{
+  "locale": "ar",
+  "version": 1,
+  "topics": [
+    {
+      "id": "quick_start",
+      "title": "ابدأ الترجمة خلال دقيقة",
+      "subtitle": "أسرع طريقة لتشغيل LiveGame مع اللعبة الحالية.",
+      "category": "ابدأ هنا",
+      "tags": ["بدء", "تشغيل", "جلسة", "Start", "WASAPI", "أوفرلاي"],
+      "estimatedReadSeconds": 55,
+      "priority": 10,
+      "heroVisualKey": "translation_line",
+      "relatedRoute": "live",
+      "steps": [
+        {
+          "title": "افتح اللعبة أولًا",
+          "bodyHtml": "<p>شغّل اللعبة أو البث الذي تريد ترجمته قبل بدء الجلسة. LiveGame يعتمد على <strong>صوت النظام</strong>، لذلك تأكد أن الصوت يخرج من نفس <strong>جهاز الإخراج</strong> الذي تسمعه.</p>",
+          "visualKey": "settings_sliders",
+          "calloutType": "info",
+          "keyTerms": ["صوت النظام", "جهاز الإخراج"]
+        },
+        {
+          "title": "ابدأ الالتقاط",
+          "bodyHtml": "<p>اضغط Start أو زر بدء الجلسة. سيبدأ LiveGame في الاستماع لصوت الكمبيوتر عبر <strong>WASAPI loopback</strong>، بدون استخدام الميكروفون وبدون تصوير الشاشة.</p>",
+          "visualKey": "audio_wave",
+          "calloutType": "success",
+          "keyTerms": ["WASAPI", "بدون ميكروفون", "بدون OCR"],
+          "primaryActionLabel": "ابدأ الجلسة"
+        },
+        {
+          "title": "راقب الأوفرلاي",
+          "bodyHtml": "<p>عندما يكتشف التطبيق كلامًا واضحًا، ستظهر الترجمة في <strong>الأوفرلاي</strong>. بعض الجمل قد تتحسن بعد لحظة قصيرة إذا وصل <strong>تحسين لاحق</strong> أفضل.</p>",
+          "visualKey": "overlay_mock",
+          "calloutType": "tip",
+          "keyTerms": ["الأوفرلاي", "تحسين لاحق"]
+        }
+      ]
+    },
+    {
+      "id": "overlay_basics",
+      "title": "فهم الأوفرلاي",
+      "subtitle": "كيف تظهر الترجمة فوق تجربتك بدون تشويش.",
+      "category": "الأوفرلاي",
+      "tags": ["أوفرلاي", "ظهور", "شفافية", "حجم", "مكان"],
+      "estimatedReadSeconds": 45,
+      "priority": 20,
+      "heroVisualKey": "overlay_mock",
+      "relatedSettingKey": "overlay",
+      "steps": [
+        {
+          "title": "ما هو الأوفرلاي؟",
+          "bodyHtml": "<p>الأوفرلاي هو طبقة صغيرة تعرض الترجمة فوق الشاشة. الهدف أن تقرأ المعنى بسرعة بدون الرجوع إلى نافذة البرنامج.</p>",
+          "visualKey": "overlay_mock",
+          "calloutType": "info",
+          "keyTerms": ["الأوفرلاي", "الترجمة"]
+        },
+        {
+          "title": "مدة ظهور السطر",
+          "bodyHtml": "<p>يبقى السطر مدة كافية للقراءة، وقد تزيد المدة قليلًا حسب طول الجملة. هذا مقصود حتى لا تختفي الترجمة بسرعة أثناء الحوار.</p>",
+          "visualKey": "translation_line",
+          "calloutType": "tip",
+          "keyTerms": ["مدة القراءة", "طول الجملة"]
+        },
+        {
+          "title": "أفضل ضبط",
+          "bodyHtml": "<p>اختر حجمًا واضحًا، شفافية مريحة، ومكانًا لا يغطي واجهة اللعبة مثل الخريطة أو شريط الصحة.</p>",
+          "visualKey": "settings_sliders",
+          "calloutType": "success",
+          "keyTerms": ["الحجم", "الشفافية", "المكان"]
+        }
+      ]
+    },
+    {
+      "id": "audio_source",
+      "title": "مصدر الصوت",
+      "subtitle": "ما الذي يسمعه LiveGame فعلًا؟",
+      "category": "الصوت",
+      "tags": ["صوت", "WASAPI", "loopback", "ميكروفون", "جهاز الإخراج"],
+      "estimatedReadSeconds": 55,
+      "priority": 30,
+      "heroVisualKey": "audio_wave",
+      "relatedSettingKey": "audio",
+      "steps": [
+        {
+          "title": "صوت النظام وليس الميكروفون",
+          "bodyHtml": "<p>LiveGame يلتقط صوت الكمبيوتر عبر <strong>WASAPI loopback</strong>. هذا يعني أنه يستمع لما يخرج من السماعات أو السماعة الرأسية، وليس صوت غرفتك.</p>",
+          "visualKey": "audio_wave",
+          "calloutType": "info",
+          "keyTerms": ["صوت النظام", "WASAPI loopback", "ليس الميكروفون"]
+        },
+        {
+          "title": "عند عدم ظهور الترجمة",
+          "bodyHtml": "<p>تحقق أن اللعبة تصدر صوتًا فعلًا، وأن جهاز الإخراج في ويندوز هو نفس الجهاز الذي يستخدمه التطبيق.</p>",
+          "visualKey": "troubleshoot",
+          "calloutType": "troubleshoot",
+          "keyTerms": ["جهاز الإخراج", "ويندوز"]
+        },
+        {
+          "title": "الصوت الضعيف أو المتقطع",
+          "bodyHtml": "<p>إذا كان الحوار منخفضًا جدًا مقارنة بالموسيقى أو المؤثرات، قد يحتاج النظام وقتًا أطول لاكتشاف الكلام. جرّب رفع صوت الحوار من إعدادات اللعبة إن وُجد.</p>",
+          "visualKey": "audio_wave",
+          "calloutType": "tip",
+          "keyTerms": ["الحوار", "الموسيقى", "اكتشاف الكلام"]
+        }
+      ]
+    },
+    {
+      "id": "translation_quality",
+      "title": "جودة الترجمة والتحسين",
+      "subtitle": "لماذا تظهر بعض الجمل فورًا وبعضها يتحسن لاحقًا؟",
+      "category": "الترجمة",
+      "tags": ["ترجمة", "تحسين", "مصطلحات", "أسماء", "OpenAI"],
+      "estimatedReadSeconds": 50,
+      "priority": 40,
+      "heroVisualKey": "translation_line",
+      "relatedSettingKey": "translation",
+      "steps": [
+        {
+          "title": "ترجمة أساسية أولًا",
+          "bodyHtml": "<p>يعرض LiveGame الترجمة الأساسية بسرعة حتى لا يفوتك الحوار.</p>",
+          "visualKey": "translation_line",
+          "calloutType": "info",
+          "keyTerms": ["ترجمة أساسية", "بسرعة"]
+        },
+        {
+          "title": "تحسين لاحق آمن",
+          "bodyHtml": "<p>إذا وصل تحسين أفضل للجملة نفسها، قد يتم تحديث السطر بدون حذف الترجمة الأصلية.</p>",
+          "visualKey": "translation_line",
+          "calloutType": "success",
+          "keyTerms": ["تحسين لاحق", "تحديث السطر"]
+        },
+        {
+          "title": "الأسماء والمصطلحات",
+          "bodyHtml": "<p>يحاول التطبيق الحفاظ على أسماء الشخصيات، الأماكن، والمهارات بدل ترجمتها بشكل حرفي.</p>",
+          "visualKey": "settings_sliders",
+          "calloutType": "tip",
+          "keyTerms": ["أسماء الشخصيات", "الأماكن", "المهارات"]
+        }
+      ]
+    },
+    {
+      "id": "game_context",
+      "title": "سياق اللعبة",
+      "subtitle": "كيف يساعد LiveGame في فهم أسماء وشخصيات اللعبة.",
+      "category": "الألعاب",
+      "tags": ["سياق", "لعبة", "نافذة نشطة", "شخصيات", "مصطلحات"],
+      "estimatedReadSeconds": 60,
+      "priority": 50,
+      "heroVisualKey": "game_context",
+      "relatedSettingKey": "context",
+      "steps": [
+        {
+          "title": "ما معنى سياق اللعبة؟",
+          "bodyHtml": "<p>عند التعرف على اللعبة النشطة، يستخدم LiveGame معلومات مساعدة مثل أسماء الشخصيات والمناطق والمصطلحات لتحسين الترجمة.</p>",
+          "visualKey": "game_context",
+          "calloutType": "info",
+          "keyTerms": ["اللعبة النشطة", "أسماء الشخصيات", "المصطلحات"]
+        },
+        {
+          "title": "مهم: السياق مستنتج",
+          "bodyHtml": "<p>السياق يعتمد على نافذة اللعبة النشطة، وليس ربطًا مؤكدًا بمصدر الصوت. إذا كان هناك فيديو أو صوت آخر يعمل بالخلفية، قد لا يطابق السياق مصدر الصوت.</p>",
+          "visualKey": "warning",
+          "calloutType": "warning",
+          "keyTerms": ["السياق مستنتج", "نافذة اللعبة", "مصدر الصوت"]
+        },
+        {
+          "title": "أفضل استخدام",
+          "bodyHtml": "<p>اجعل اللعبة التي تريد ترجمتها هي النافذة النشطة، وأغلق الأصوات غير المهمة عند الحاجة.</p>",
+          "visualKey": "game_context",
+          "calloutType": "success",
+          "keyTerms": ["النافذة النشطة", "الأصوات غير المهمة"]
+        }
+      ]
+    },
+    {
+      "id": "shortcuts",
+      "title": "الاختصارات",
+      "subtitle": "تحكم سريع بدون مغادرة اللعبة.",
+      "category": "ابدأ هنا",
+      "tags": ["اختصارات", "F1", "F2", "F3", "تحكم"],
+      "estimatedReadSeconds": 35,
+      "priority": 60,
+      "heroVisualKey": "shortcuts",
+      "steps": [
+        {
+          "title": "اختصارات أساسية",
+          "bodyHtml": "<p>استخدم الاختصارات لتشغيل أو إيقاف الجلسة، إظهار أو إخفاء الأوفرلاي، وفتح الإعدادات بسرعة.</p>",
+          "visualKey": "shortcuts",
+          "calloutType": "info",
+          "keyTerms": ["تشغيل", "إيقاف", "الأوفرلاي"]
+        },
+        {
+          "title": "تجنب التعارض",
+          "bodyHtml": "<p>اختر اختصارات لا تستخدمها اللعبة نفسها حتى لا يحدث تداخل أثناء اللعب.</p>",
+          "visualKey": "warning",
+          "calloutType": "warning",
+          "keyTerms": ["تعارض", "تداخل"]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting_no_translation",
+      "title": "لا تظهر ترجمة؟",
+      "subtitle": "خطوات تشخيص سريعة.",
+      "category": "المشاكل",
+      "tags": ["مشكلة", "لا تظهر", "API", "اتصال", "صوت"],
+      "estimatedReadSeconds": 45,
+      "priority": 70,
+      "heroVisualKey": "troubleshoot",
+      "steps": [
+        {
+          "title": "تحقق من الصوت",
+          "bodyHtml": "<p>تأكد أن اللعبة تصدر صوتًا وأنك تسمعه من جهاز الإخراج الصحيح.</p>",
+          "visualKey": "audio_wave",
+          "calloutType": "troubleshoot",
+          "keyTerms": ["الصوت", "جهاز الإخراج"]
+        },
+        {
+          "title": "تحقق من الجلسة",
+          "bodyHtml": "<p>تأكد أن الجلسة تعمل وأن حالة الاتصال لا تعرض خطأ.</p>",
+          "visualKey": "settings_sliders",
+          "calloutType": "troubleshoot",
+          "keyTerms": ["الجلسة", "حالة الاتصال"]
+        },
+        {
+          "title": "تحقق من OpenAI",
+          "bodyHtml": "<p>إذا ظهرت أخطاء API أو اتصال، راجع مفتاح API والاتصال بالإنترنت.</p>",
+          "visualKey": "warning",
+          "calloutType": "warning",
+          "keyTerms": ["API", "مفتاح API", "الإنترنت"]
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting_fragmentation",
+      "title": "الجمل متقطعة؟",
+      "subtitle": "لماذا قد تظهر الجملة على سطرين؟",
+      "category": "المشاكل",
+      "tags": ["تقطيع", "جمل", "وقفات", "تأخير", "حوار"],
+      "estimatedReadSeconds": 35,
+      "priority": 80,
+      "heroVisualKey": "troubleshoot",
+      "steps": [
+        {
+          "title": "الوقفات القصيرة",
+          "bodyHtml": "<p>عندما يتوقف المتحدث لحظة قصيرة، قد يعتبر النظام أن الجملة انتهت. تم ضبط LiveGame لتقليل هذا قدر الإمكان بدون ابتلاع الكلمات.</p>",
+          "visualKey": "audio_wave",
+          "calloutType": "info",
+          "keyTerms": ["الوقفات القصيرة", "الجملة انتهت"]
+        },
+        {
+          "title": "متى يكون طبيعيًا؟",
+          "bodyHtml": "<p>في الحوارات السريعة أو المتقطعة داخل الألعاب، ظهور عبارتين قصيرتين أفضل من انتظار طويل قد يؤخر الترجمة.</p>",
+          "visualKey": "translation_line",
+          "calloutType": "tip",
+          "keyTerms": ["الحوارات السريعة", "انتظار طويل"]
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "الخصوصية",
+      "subtitle": "ما الذي يلتقطه LiveGame وما الذي لا يلتقطه.",
+      "category": "الخصوصية",
+      "tags": ["خصوصية", "OCR", "ميكروفون", "صوت النظام", "معالجة"],
+      "estimatedReadSeconds": 45,
+      "priority": 90,
+      "heroVisualKey": "privacy_shield",
+      "steps": [
+        {
+          "title": "لا تصوير شاشة",
+          "bodyHtml": "<p>LiveGame لا يستخدم OCR ولا يقرأ النصوص من الشاشة.</p>",
+          "visualKey": "privacy_shield",
+          "calloutType": "success",
+          "keyTerms": ["لا يستخدم OCR", "الشاشة"]
+        },
+        {
+          "title": "لا ميكروفون",
+          "bodyHtml": "<p>LiveGame لا يستمع إلى الميكروفون. مصدره الأساسي هو صوت النظام.</p>",
+          "visualKey": "privacy_shield",
+          "calloutType": "success",
+          "keyTerms": ["لا ميكروفون", "صوت النظام"]
+        },
+        {
+          "title": "الصوت المرسل للمعالجة",
+          "bodyHtml": "<p>عند تشغيل الجلسة، تتم معالجة مقاطع الكلام المطلوبة للترجمة حسب إعدادات الخدمة المستخدمة.</p>",
+          "visualKey": "audio_wave",
+          "calloutType": "info",
+          "keyTerms": ["مقاطع الكلام", "الخدمة المستخدمة"]
+        }
+      ]
+    },
+    {
+      "id": "performance_latency",
+      "title": "الأداء والتأخير",
+      "subtitle": "كيف تحصل على ترجمة مستقرة وسريعة.",
+      "category": "الترجمة",
+      "tags": ["أداء", "تأخير", "شبكة", "استقرار", "موسيقى"],
+      "estimatedReadSeconds": 40,
+      "priority": 100,
+      "heroVisualKey": "performance",
+      "steps": [
+        {
+          "title": "ما الذي يسبب التأخير؟",
+          "bodyHtml": "<p>التأخير قد ينتج من طول الجملة، جودة الصوت، ضغط الجهاز، أو زمن استجابة الشبكة.</p>",
+          "visualKey": "performance",
+          "calloutType": "info",
+          "keyTerms": ["طول الجملة", "جودة الصوت", "استجابة الشبكة"]
+        },
+        {
+          "title": "أفضل ممارسات",
+          "bodyHtml": "<p>أغلق التطبيقات الثقيلة غير الضرورية، استخدم اتصالًا مستقرًا، وخفف صوت الموسيقى داخل اللعبة إذا كان يغطي الحوار.</p>",
+          "visualKey": "settings_sliders",
+          "calloutType": "tip",
+          "keyTerms": ["اتصال مستقر", "الموسيقى", "الحوار"]
+        }
+      ]
+    },
+    {
+      "id": "menu_map",
+      "title": "خريطة القوائم",
+      "subtitle": "ما وظيفة كل قسم في LiveGame؟",
+      "category": "ابدأ هنا",
+      "tags": ["قوائم", "شرح القوائم", "Start", "Game Mode", "Settings", "Game Packs"],
+      "estimatedReadSeconds": 95,
+      "priority": 15,
+      "heroVisualKey": "menu_map",
+      "steps": [
+        {
+          "title": "Start",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> يبدأ أو يوقف جلسة الترجمة الحية. <strong>متى تفتحه:</strong> بعد تشغيل اللعبة والتأكد من خروج الصوت. <strong>خطأ شائع:</strong> الضغط قبل أن تصدر اللعبة صوتًا واضحًا. <strong>إجراء مرتبط:</strong> اختر Game Mode أو General Mode أولًا.</p>",
+          "visualKey": "translation_line",
+          "calloutType": "success",
+          "keyTerms": ["Start", "جلسة الترجمة", "Game Mode"]
+        },
+        {
+          "title": "Game Mode",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> يهيئ LiveGame لتجربة لعبة نشطة وسياق ألعاب. <strong>متى تفتحه:</strong> عندما تكون اللعبة هي المصدر الأساسي للصوت. <strong>خطأ شائع:</strong> ترك فيديو آخر يعمل بالخلفية ثم توقع سياق مطابق له. <strong>إجراء مرتبط:</strong> اجعل نافذة اللعبة في المقدمة.</p>",
+          "visualKey": "game_context",
+          "calloutType": "info",
+          "keyTerms": ["Game Mode", "اللعبة النشطة", "السياق"]
+        },
+        {
+          "title": "General Mode",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> يسمح بالتعامل مع صوت سطح المكتب بشكل عام. <strong>متى تفتحه:</strong> عند ترجمة بث أو تطبيق صوتي ليس لعبة مباشرة. <strong>خطأ شائع:</strong> استخدامه مع لعبة تحتاج سياق أسماء وشخصيات. <strong>إجراء مرتبط:</strong> عد إلى Game Mode عند اللعب.</p>",
+          "visualKey": "audio_wave",
+          "calloutType": "tip",
+          "keyTerms": ["General Mode", "سطح المكتب", "Game Mode"]
+        },
+        {
+          "title": "Quest Guide",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> يساعدك في فهم هدف مهمة داخل اللعبة عندما تكون هذه الميزة متاحة. <strong>متى تفتحه:</strong> عند التوقف أمام وصف مهمة أو هدف غير واضح. <strong>خطأ شائع:</strong> اعتباره جزءًا من الترجمة الصوتية المباشرة. <strong>إجراء مرتبط:</strong> افتحه فقط عندما تحتاج شرح مهمة.</p>",
+          "visualKey": "troubleshoot",
+          "calloutType": "info",
+          "keyTerms": ["Quest Guide", "مهمة", "شرح"]
+        },
+        {
+          "title": "شرح العناصر / UI Guide",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> كان يشرح عناصر واجهة اللعبة، أما الآن فهذا المسار يفتح Guide Center الجديد. <strong>متى تفتحه:</strong> عندما تريد شرحًا منظمًا لطريقة تشغيل LiveGame ومفاهيمه. <strong>خطأ شائع:</strong> توقع أنه يلتقط الشاشة أو يستخدم OCR. <strong>إجراء مرتبط:</strong> استخدم البحث أو اختر بطاقة من الدليل.</p>",
+          "visualKey": "menu_map",
+          "calloutType": "success",
+          "keyTerms": ["Guide Center", "شرح العناصر", "بدون OCR"]
+        },
+        {
+          "title": "Game Packs",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> يعرض حزم ومعلومات ألعاب يمكن أن تساعد في تحسين المصطلحات والسياق. <strong>متى تفتحه:</strong> عندما تريد مراجعة دعم لعبة أو حزمة مرتبطة بها. <strong>خطأ شائع:</strong> استخدامه كزر بدء للترجمة. <strong>إجراء مرتبط:</strong> ارجع إلى Start لبدء الجلسة.</p>",
+          "visualKey": "game_context",
+          "calloutType": "tip",
+          "keyTerms": ["Game Packs", "المصطلحات", "السياق"]
+        },
+        {
+          "title": "Universal Translator",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> يفتح أداة ترجمة عامة داخل التطبيق. <strong>متى تفتحه:</strong> عند الحاجة لترجمة خارج تدفق اللعبة الصوتي. <strong>خطأ شائع:</strong> الخلط بينها وبين الأوفرلاي الحي. <strong>إجراء مرتبط:</strong> استخدم Live Translation للترجمة أثناء اللعب.</p>",
+          "visualKey": "translation_line",
+          "calloutType": "info",
+          "keyTerms": ["Universal Translator", "ترجمة عامة", "الأوفرلاي"]
+        },
+        {
+          "title": "دليل القوائم / Menu Guide",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> يفتح هذا الدليل الذي تقرأه الآن. <strong>متى تفتحه:</strong> عندما تريد معرفة وظيفة قسم أو حل مشكلة بسرعة. <strong>خطأ شائع:</strong> قراءة كل شيء دفعة واحدة. <strong>إجراء مرتبط:</strong> ابدأ ببطاقة \"ابدأ الترجمة خلال دقيقة\" ثم عد عند الحاجة.</p>",
+          "visualKey": "menu_map",
+          "calloutType": "success",
+          "keyTerms": ["دليل القوائم", "Menu Guide", "ابدأ هنا"]
+        },
+        {
+          "title": "World Info / Game Bio",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> يعرض ملخصات ومعلومات عن عالم اللعبة عند توفرها. <strong>متى تفتحه:</strong> إذا أردت فهم خلفية أسماء أو أماكن. <strong>خطأ شائع:</strong> اعتباره مؤشرًا على مصدر الصوت الحالي. <strong>إجراء مرتبط:</strong> راقب سياق اللعبة في الصفحة الرئيسية.</p>",
+          "visualKey": "game_context",
+          "calloutType": "info",
+          "keyTerms": ["World Info", "Game Bio", "عالم اللعبة"]
+        },
+        {
+          "title": "Settings",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> يفتح إعدادات التطبيق مثل مظهر الأوفرلاي ونماذج الترجمة. <strong>متى تفتحه:</strong> عند تغيير الحجم، الشفافية، المفاتيح، أو الخيارات العامة. <strong>خطأ شائع:</strong> تغيير إعدادات كثيرة أثناء جلسة نشطة ثم صعوبة معرفة السبب. <strong>إجراء مرتبط:</strong> غيّر خيارًا واحدًا ثم اختبره.</p>",
+          "visualKey": "settings_sliders",
+          "calloutType": "tip",
+          "keyTerms": ["Settings", "الأوفرلاي", "مفتاح API"]
+        },
+        {
+          "title": "Account",
+          "bodyHtml": "<p><strong>ما يفعله:</strong> يفتح معلومات الحساب وتسجيل الدخول أو الخروج. <strong>متى تفتحه:</strong> عند إدارة الجلسة أو الاشتراك. <strong>خطأ شائع:</strong> البحث داخله عن إعدادات الصوت أو الترجمة. <strong>إجراء مرتبط:</strong> استخدم Settings للإعدادات التقنية.</p>",
+          "visualKey": "privacy_shield",
+          "calloutType": "info",
+          "keyTerms": ["Account", "الحساب", "Settings"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "gameId": "genshin",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "gearSets": [
+    {
+      "gearSetId": "emblem_of_severed_fate",
+      "gameId": "genshin",
+      "displayName": "Emblem of Severed Fate",
+      "setType": "Artifact",
+      "effects": ["Energy recharge support", "Burst damage scaling"],
+      "compatibleTags": ["burst", "energy recharge", "off-field"]
+    },
+    {
+      "gearSetId": "deepwood_memories",
+      "gameId": "genshin",
+      "displayName": "Deepwood Memories",
+      "setType": "Artifact",
+      "effects": ["Dendro support", "Team dendro damage support"],
+      "compatibleTags": ["dendro", "support"]
+    }
+  ]
+}

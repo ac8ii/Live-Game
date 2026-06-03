@@ -1,0 +1,25 @@
+{
+  "gameId": "star_rail",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "gearSets": [
+    {
+      "gearSetId": "knight_of_purity_palace",
+      "gameId": "star_rail",
+      "displayName": "Knight of Purity Palace",
+      "setType": "Relic",
+      "effects": ["Defense support", "Shield strength support"],
+      "compatibleTags": ["preservation", "shield", "defense"]
+    },
+    {
+      "gearSetId": "messenger_traversing_hackerspace",
+      "gameId": "star_rail",
+      "displayName": "Messenger Traversing Hackerspace",
+      "setType": "Relic",
+      "effects": ["Speed support", "Team tempo support"],
+      "compatibleTags": ["support", "harmony", "speed"]
+    }
+  ]
+}

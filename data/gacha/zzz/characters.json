@@ -1,0 +1,35 @@
+{
+  "gameId": "zzz",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "characters": [
+    {
+      "characterId": "nicole",
+      "gameId": "zzz",
+      "displayName": "Nicole Demara",
+      "rarity": 4,
+      "elementOrAttribute": "Ether",
+      "weaponOrClass": "Support",
+      "factionOrRegion": "Cunning Hares",
+      "roles": ["support", "debuffer"],
+      "tags": ["ether", "support", "debuff", "cunning hares"],
+      "releasePatch": "1.0",
+      "dataStatus": "seed"
+    },
+    {
+      "characterId": "anby",
+      "gameId": "zzz",
+      "displayName": "Anby Demara",
+      "rarity": 4,
+      "elementOrAttribute": "Electric",
+      "weaponOrClass": "Stun",
+      "factionOrRegion": "Cunning Hares",
+      "roles": ["stun", "daze"],
+      "tags": ["electric", "stun", "daze", "cunning hares"],
+      "releasePatch": "1.0",
+      "dataStatus": "seed"
+    }
+  ]
+}

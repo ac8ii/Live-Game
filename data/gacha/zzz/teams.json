@@ -1,0 +1,19 @@
+{
+  "gameId": "zzz",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "teams": [
+    {
+      "teamTemplateId": "zzz_cunning_hares_seed",
+      "gameId": "zzz",
+      "displayName": "Cunning Hares Utility Core",
+      "characterIds": ["nicole", "anby"],
+      "requiredRoles": ["support", "stun", "attack"],
+      "synergyTags": ["support", "stun", "cunning hares"],
+      "contentModes": ["general", "shiyu"],
+      "notes": ["Seed template only; add an attack agent based on account ownership."]
+    }
+  ]
+}

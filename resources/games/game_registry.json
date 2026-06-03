@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "game_id": "genshin_impact",
+      "display_name": "Genshin Impact",
+      "profile_path": ":/games/profiles/genshin_impact.json",
+      "aliases": ["genshin impact", "genshin", "yuan shen"],
+      "executable_names": ["GenshinImpact.exe", "YuanShen.exe"],
+      "title_fragments": ["genshin impact", "yuan shen"]
+    },
+    {
+      "game_id": "wuthering_waves",
+      "display_name": "Wuthering Waves",
+      "profile_path": ":/games/profiles/wuthering_waves.json",
+      "aliases": ["wuthering waves", "wuwa"],
+      "executable_names": ["Client-Win64-Shipping.exe", "Wuthering Waves.exe"],
+      "title_fragments": ["wuthering waves"]
+    },
+    {
+      "game_id": "seven_deadly_sins_origin",
+      "display_name": "The Seven Deadly Sins: Origin",
+      "profile_path": ":/games/profiles/seven_deadly_sins_origin.json",
+      "aliases": ["the seven deadly sins origin", "seven deadly sins origin"],
+      "executable_names": ["Sevendeadlysins Origin Win64 Shipping.exe"],
+      "title_fragments": ["the seven deadly sins: origin", "seven deadly sins origin", "sevendeadlysins origin win64 shipping"]
+    },
+    {
+      "game_id": "nier_automata",
+      "display_name": "NieR: Automata",
+      "profile_path": ":/games/profiles/nier_automata.json",
+      "aliases": ["nier automata", "nier: automata"],
+      "executable_names": ["NieRAutomata.exe"],
+      "title_fragments": ["nier automata", "nier: automata"]
+    },
+    {
+      "game_id": "elden_ring",
+      "display_name": "Elden Ring",
+      "profile_path": ":/games/profiles/elden_ring.json",
+      "aliases": ["elden ring", "shadow of the erdtree"],
+      "executable_names": ["eldenring.exe", "start_protected_game.exe"],
+      "title_fragments": ["elden ring", "shadow of the erdtree"]
+    }
+  ]
+}

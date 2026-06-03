@@ -1,0 +1,5 @@
+msgid "Shop"
+msgstr ""
+
+msgid "Settings"
+msgstr ""

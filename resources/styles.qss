@@ -1,0 +1,674 @@
+/* =========================================================
+   LiveGame Gacha Anime Pixel UI Skin
+   Theme tokens for quick tuning:
+   background: deep navy #070A18 -> violet night #15102F
+   panel: glass navy #111A34 / elevated #18244A
+   border: luminous violet #433A84 / cyan rim #65E8FF
+   accent cyan: #65E8FF
+   accent magenta: #FF78D4
+   accent gold: #FFD46A
+   text primary: #F7FBFF
+   text secondary: #B8C6E8
+   ========================================================= */
+
+QMainWindow#LiveGameMainWindow,
+QDialog#settingsDialog,
+QDialog#gameStoryBriefDialog,
+QDialog#loginDialog,
+QDialog#subscriptionDialog,
+QDialog#accountDialog,
+QWidget#windowRoot,
+QFrame#livegameRoot {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #070A18,
+                                stop:0.42 #11183A,
+                                stop:0.72 #1D1240,
+                                stop:1 #081225);
+}
+
+QWidget#ModernWindowChrome {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #0A1024,
+                                stop:0.46 #171B44,
+                                stop:1 #261447);
+    border-bottom: 1px solid #4E4A9B;
+}
+
+QWidget#ChromeDragArea,
+QWidget#ChromeControls,
+QWidget#ModernChromeContentHost,
+QWidget#nativeAssistPage,
+QWidget#NativeWorkbenchRow,
+QStackedWidget#liveContentStack,
+QWidget#NativeTranscriptHeader,
+QScrollArea#NativeTranscriptList,
+QWidget#NativeTranscriptViewport,
+QFrame#toolButtonRow,
+QFrame#NativeHintLine,
+QFrame#NativeStatusLine,
+QFrame#NativeControlStrip {
+    background: transparent;
+    border: 0;
+}
+
+QLabel {
+    background: transparent;
+    color: #F7FBFF;
+    font-family: "Segoe UI", "Noto Sans Arabic", "Tahoma", "Arial";
+    letter-spacing: 0;
+}
+
+QSplitter#NativeWorkbenchSplitter {
+    background: transparent;
+    border: 0;
+}
+
+QSplitter#NativeWorkbenchSplitter::handle {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 rgba(101, 232, 255, 0),
+                                stop:0.48 rgba(101, 232, 255, 72),
+                                stop:0.52 rgba(255, 120, 212, 56),
+                                stop:1 rgba(101, 232, 255, 0));
+    border: 0;
+}
+
+QFrame#leftRail,
+QFrame#centerPanel,
+QFrame#rightTranslationLog,
+QFrame#statusStrip,
+QFrame#nativeBrandBanner,
+QFrame#forgedPanel,
+QFrame#parchmentPanel,
+QFrame#NativeUtilitySection,
+QFrame#NativeActivitySurface,
+QFrame#settingsCard,
+QFrame#historyEntry,
+QFrame#loginShellCard,
+QFrame#loginBrandPanel,
+QFrame#loginFormCard,
+QFrame#subscriptionSummaryCard,
+QFrame#subscriptionPlanCard,
+QFrame#subscriptionBenefitsCard,
+QFrame#subscriptionBillingCard,
+QFrame#accountSummaryCard,
+QFrame#accountActionsCard,
+QFrame#questHelpStatePanel {
+    border: 1px solid #3F4A90;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #203377,
+                                stop:0.52 #16275F,
+                                stop:1 #101A3E);
+}
+
+QFrame#leftRail {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #202B63,
+                                stop:0.48 #172355,
+                                stop:1 #101838);
+    border-color: #5B61C7;
+}
+
+QFrame#centerPanel {
+    border-color: #65E8FF;
+    background: qradialgradient(cx:0.50, cy:0.15, radius:1.05,
+                                fx:0.50, fy:0.10,
+                                stop:0 #335FB4,
+                                stop:0.34 #223A83,
+                                stop:1 #121A42);
+}
+
+QFrame#rightTranslationLog {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #FBFDFF,
+                                stop:0.55 #EEF6FF,
+                                stop:1 #E8EEFF);
+    border-color: #93DEFF;
+}
+
+QFrame#fantasyTopHeader {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #111A3C,
+                                stop:0.36 #17265A,
+                                stop:0.72 #2B1852,
+                                stop:1 #111A3C);
+    border: 1px solid #4E56AA;
+    border-bottom-color: #65E8FF;
+}
+
+QLabel#fantasyTopHeaderTitle {
+    color: #F7FBFF;
+    font-family: "Segoe UI Semibold", "Segoe UI", "Tahoma";
+    font-size: 19px;
+    font-weight: 850;
+}
+
+QLabel#fantasyTopHeaderSubtitle {
+    color: #9FEFFF;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QLabel#ChromeTitle {
+    color: #F7FBFF;
+    font-family: "Segoe UI Semibold", "Segoe UI", "Tahoma";
+    font-size: 13px;
+    font-weight: 800;
+}
+
+QPushButton#ChromeButtonMinimize,
+QPushButton#ChromeButtonMaximize,
+QPushButton#ChromeButtonClose {
+    color: #B8C6E8;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    font-family: "Segoe UI Semibold", "Segoe UI", "Tahoma";
+    font-size: 11px;
+    font-weight: 760;
+}
+
+QPushButton#ChromeButtonMinimize:hover,
+QPushButton#ChromeButtonMaximize:hover {
+    color: #F7FBFF;
+    background-color: #26306B;
+}
+
+QPushButton#ChromeButtonClose:hover {
+    color: #FFFFFF;
+    background-color: #D84B86;
+}
+
+QFrame#nativeBrandBanner {
+    border-color: #FFD46A;
+    background: qradialgradient(cx:0.5, cy:0.18, radius:0.95,
+                                fx:0.5, fy:0.08,
+                                stop:0 #4B72D0,
+                                stop:0.50 #293C91,
+                                stop:1 #1B2355);
+}
+
+QLabel#nativeBrandTitle {
+    color: #FFFFFF;
+    font-family: "Segoe UI Semibold", "Segoe UI", "Tahoma";
+    font-size: 27px;
+    font-weight: 900;
+}
+
+QLabel#nativePanelTitle,
+QLabel#nativeFeedTitle {
+    color: #FFD46A;
+    font-family: "Segoe UI Semibold", "Segoe UI", "Tahoma";
+    font-size: 15px;
+    font-weight: 830;
+}
+
+QFrame#rightTranslationLog QLabel#nativeFeedTitle {
+    color: #22366E;
+    font-size: 17px;
+}
+
+QLabel#nativeGameTitle {
+    color: #FFFFFF;
+    font-family: "Segoe UI Semibold", "Segoe UI", "Tahoma";
+    font-size: 22px;
+    font-weight: 850;
+}
+
+QLabel#nativeGameSubtitle,
+QLabel#nativeControlDetail,
+QLabel#nativeMutedLine,
+QLabel#nativeHintText,
+QLabel#nativeMetricText {
+    color: #B8C6E8;
+    font-size: 13px;
+    font-weight: 560;
+}
+
+QFrame#rightTranslationLog QLabel#nativeMutedLine,
+QFrame#rightTranslationLog QLabel#nativeHintText {
+    color: #52658F;
+}
+
+QFrame#parchmentPanel QLabel#nativePanelTitle,
+QFrame#parchmentPanel QLabel#nativeContextSummary {
+    color: #EAF7FF;
+}
+
+QFrame#parchmentPanel QLabel#nativePanelTitle {
+    color: #FFD46A;
+    font-size: 16px;
+    font-weight: 850;
+}
+
+QLabel#nativeContextSummary {
+    color: #CFE2FF;
+    font-size: 13px;
+    font-weight: 620;
+}
+
+QLabel#NativeNyraStatus {
+    color: #F7FBFF;
+    font-size: 14px;
+    font-weight: 780;
+}
+
+QLabel#nativeShortcutHints {
+    color: #9FEFFF;
+    background: #0C1530;
+    border: 1px solid #324C8C;
+    padding: 8px 10px;
+    font-size: 11px;
+    font-weight: 760;
+}
+
+QFrame#nativeGameIconFrame {
+    border: 1px solid #65E8FF;
+    background: qradialgradient(cx:0.50, cy:0.36, radius:0.75,
+                                fx:0.50, fy:0.22,
+                                stop:0 #6FF0FF,
+                                stop:0.24 #2F5D9C,
+                                stop:0.70 #1B2150,
+                                stop:1 #0B1026);
+}
+
+QLabel#contentIconLabel,
+QLabel#nativeMetricValue,
+QLabel#nativeTranslationCountValue {
+    color: #FFD46A;
+    font-weight: 850;
+}
+
+QLabel#contentIconLabel {
+    font-size: 25px;
+}
+
+QLabel#nativeMetricTitle {
+    color: #8EA4D8;
+    font-size: 11px;
+    font-weight: 720;
+}
+
+QFrame#forgedPanel {
+    border-color: #65E8FF;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #2F61B8,
+                                stop:0.50 #263B8C,
+                                stop:1 #572B86);
+}
+
+QFrame#parchmentPanel {
+    border-color: #FF78D4;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #39256E,
+                                stop:0.48 #1D3A82,
+                                stop:1 #18265B);
+}
+
+QFrame#NativeActivitySurface {
+    border-color: #4057A4;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #152963,
+                                stop:0.68 #111F4B,
+                                stop:1 #0D1635);
+}
+
+QFrame#NativeUtilitySection {
+    border-color: #4F65BB;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #243B86,
+                                stop:1 #141F4B);
+}
+
+QPushButton#primaryStartButton,
+QPushButton#modeButton,
+QPushButton#toolTabButton,
+QPushButton#accountButton,
+QPushButton#settingsButton,
+QPushButton#autoLogControl,
+QPushButton#returnToLatestButton,
+QPushButton#settingsDialogCloseButton,
+QPushButton#sheetCloseButton,
+QPushButton#sheetYoutubeButton,
+QPushButton#sheetRetryButton {
+    color: #F7FBFF;
+    border: 1px solid #4D5FB7;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #2C4598,
+                                stop:0.52 #233884,
+                                stop:1 #17275F);
+    padding: 8px 12px;
+    font-family: "Segoe UI Semibold", "Noto Sans Arabic", "Segoe UI", "Tahoma";
+    font-weight: 800;
+}
+
+QPushButton#primaryStartButton {
+    border-color: #FFD46A;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #2EC8F0,
+                                stop:0.45 #4566D8,
+                                stop:1 #D857C7);
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 900;
+}
+
+QPushButton#modeButton,
+QPushButton#toolTabButton {
+    font-size: 13px;
+}
+
+QPushButton#accountButton,
+QPushButton#settingsButton,
+QPushButton#autoLogControl,
+QPushButton#returnToLatestButton,
+QPushButton#settingsDialogCloseButton {
+    font-size: 12px;
+}
+
+QPushButton#primaryStartButton:hover,
+QPushButton#modeButton:hover,
+QPushButton#toolTabButton:hover,
+QPushButton#accountButton:hover,
+QPushButton#settingsButton:hover,
+QPushButton#returnToLatestButton:hover,
+QPushButton#settingsDialogCloseButton:hover,
+QPushButton#sheetCloseButton:hover,
+QPushButton#sheetYoutubeButton:hover,
+QPushButton#sheetRetryButton:hover {
+    border-color: #65E8FF;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #3C64C7,
+                                stop:0.52 #2853B2,
+                                stop:1 #203075);
+}
+
+QPushButton#primaryStartButton:pressed,
+QPushButton#modeButton:pressed,
+QPushButton#toolTabButton:pressed,
+QPushButton#accountButton:pressed,
+QPushButton#settingsButton:pressed,
+QPushButton#returnToLatestButton:pressed {
+    background: #111936;
+    padding-top: 9px;
+    padding-left: 13px;
+}
+
+QPushButton#modeButton:checked,
+QPushButton#toolTabButton:checked {
+    border-color: #FFD46A;
+    color: #FFFFFF;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #243F8E,
+                                stop:0.55 #235E91,
+                                stop:1 #61317A);
+}
+
+QPushButton#primaryStartButton:disabled,
+QPushButton#modeButton:disabled,
+QPushButton#toolTabButton:disabled,
+QPushButton#autoLogControl:disabled {
+    color: #7F8AB1;
+    border-color: #2C3565;
+    background: #11162A;
+}
+
+QPushButton#autoLogControl:disabled {
+    color: #8EA4D8;
+    background: #EDF7FF;
+    border-color: #C3E5FF;
+}
+
+QLabel#statusChip,
+QLabel[nativeHealth="true"] {
+    color: #F7FBFF;
+    border-image: url(:/ui/pixel/pixel_status_chip_frame.png) 6 6 6 6 stretch stretch;
+    border: 1px solid #4D5FB7;
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+                                stop:0 #19285C,
+                                stop:1 #101936);
+    padding: 5px 9px;
+    font-family: "Segoe UI Semibold", "Segoe UI", "Tahoma";
+    font-size: 11px;
+    font-weight: 780;
+}
+
+QLabel#statusChip[pillTone="active"],
+QLabel#statusChip[pillTone="listening"],
+QLabel#statusChip[pillTone="game"],
+QLabel#statusChip[pillTone="content"] {
+    color: #F7FBFF;
+    background: #17396A;
+    border-color: #65E8FF;
+}
+
+QLabel#statusChip[pillTone="warning"],
+QLabel#statusChip[pillTone="general"] {
+    color: #FFD46A;
+    border-color: #FFD46A;
+}
+
+QLabel#statusChip[pillTone="error"] {
+    color: #FFE8F5;
+    background: #4A183D;
+    border-color: #FF78D4;
+}
+
+QLabel#statusChip[nativeStatusRole="audio"],
+QLabel#statusChip[nativeStatusRole="translation"],
+QLabel#statusChip[nativeStatusRole="overlay"],
+QLabel#statusChip[nativeStatusRole="context"] {
+    color: #EAF7FF;
+}
+
+QLabel#NativeTranscriptEmpty,
+QLabel#NativeTranscriptText,
+QLabel#NativeTranscriptSource,
+QLabel#NativeTranscriptMeta {
+    color: #22366E;
+}
+
+QLabel#NativeTranscriptEmpty {
+    font-size: 12.5px;
+    color: #6576A4;
+}
+
+QFrame#NativeTranscriptRow {
+    border-top: 1px solid #D5E6FF;
+    background: transparent;
+}
+
+QFrame#NativeTranscriptRow[fresh="true"] {
+    border-top-color: #65E8FF;
+    background: #F6FBFF;
+}
+
+QLabel#NativeTranscriptText {
+    color: #1D2D60;
+    font-size: 14px;
+    font-weight: 580;
+}
+
+QFrame#NativeTranscriptRow[fresh="true"] QLabel#NativeTranscriptText {
+    color: #132250;
+    font-size: 15px;
+    font-weight: 720;
+}
+
+QLabel#NativeTranscriptSource {
+    color: #546692;
+    font-size: 11px;
+    font-weight: 550;
+}
+
+QLabel#NativeTranscriptMeta {
+    color: #7787B0;
+    font-size: 10px;
+    font-weight: 720;
+}
+
+QLabel[medievalFooterText="true"] {
+    color: #B8C6E8;
+    font-size: 11px;
+    font-weight: 720;
+}
+
+QFrame#statusStrip {
+    border-color: #4057A4;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+                                stop:0 #0D1531,
+                                stop:0.50 #142050,
+                                stop:1 #0D1531);
+}
+
+QScrollBar:vertical {
+    width: 11px;
+    margin: 0;
+    background: #DCEAFF;
+}
+
+QScrollBar::handle:vertical {
+    min-height: 34px;
+    border: 1px solid #79CFFF;
+    background: #65E8FF;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #FF78D4;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical,
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    height: 0;
+    background: transparent;
+}
+
+QDialog#settingsDialog QLineEdit,
+QDialog#settingsDialog QComboBox,
+QDialog#settingsDialog QTextEdit,
+QDialog#settingsDialog QPlainTextEdit,
+QDialog#loginDialog QLineEdit,
+QDialog#subscriptionDialog QLineEdit,
+QDialog#accountDialog QLineEdit {
+    color: #F7FBFF;
+    background-color: #111A34;
+    border: 1px solid #4057A4;
+    padding: 7px 9px;
+    selection-background-color: #2E7BCA;
+    font-family: "Segoe UI", "Noto Sans Arabic", "Tahoma", "Arial";
+}
+
+QDialog#settingsDialog QLineEdit:focus,
+QDialog#settingsDialog QComboBox:focus,
+QDialog#settingsDialog QTextEdit:focus,
+QDialog#settingsDialog QPlainTextEdit:focus,
+QDialog#loginDialog QLineEdit:focus,
+QDialog#subscriptionDialog QLineEdit:focus,
+QDialog#accountDialog QLineEdit:focus {
+    border-color: #65E8FF;
+}
+
+QComboBox::drop-down {
+    border: 0;
+    width: 24px;
+}
+
+QCheckBox {
+    color: #F7FBFF;
+    spacing: 8px;
+    font-family: "Segoe UI", "Noto Sans Arabic", "Tahoma";
+}
+
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #65E8FF;
+    background: #111A34;
+}
+
+QCheckBox::indicator:checked {
+    background: #65E8FF;
+    border-color: #FFD46A;
+}
+
+QMenu,
+QToolTip {
+    background: #111A34;
+    border: 1px solid #65E8FF;
+    color: #F7FBFF;
+    padding: 4px;
+    font-family: "Segoe UI", "Noto Sans Arabic", "Tahoma", "Arial";
+}
+
+QMenu::item {
+    min-height: 26px;
+    padding: 5px 18px;
+}
+
+QMenu::item:selected {
+    background: #243F8E;
+    color: #FFFFFF;
+}
+
+QLabel#loginBrandTitle,
+QLabel#loginDialogTitle,
+QLabel#subscriptionDialogTitle,
+QLabel#accountDialogTitle,
+QLabel#subscriptionCardTitle,
+QLabel#accountCardTitle,
+QLabel#settingsTitle {
+    color: #F7FBFF;
+    font-family: "Segoe UI Semibold", "Segoe UI", "Tahoma";
+    font-size: 18px;
+    font-weight: 850;
+}
+
+QLabel#loginBrandBody,
+QLabel#loginDialogSubtitle,
+QLabel#subscriptionDialogSubtitle,
+QLabel#accountDialogSubtitle,
+QLabel#subscriptionCardBody,
+QLabel#subscriptionBenefit,
+QLabel#subscriptionMetricBlock,
+QLabel#accountMetricBlock,
+QLabel#settingsSubtitle,
+QLabel#historyHint,
+QLabel#historyMeta,
+QLabel#historySource {
+    color: #B8C6E8;
+}
+
+QLabel#loginMessageBanner,
+QLabel#subscriptionMessageBanner {
+    color: #F7FBFF;
+    background: #111A34;
+    border: 1px solid #4057A4;
+    padding: 8px 10px;
+}
+
+QLabel#historyTranslation {
+    color: #F7FBFF;
+    font-size: 13px;
+}
+
+QFrame#historyEntry {
+    border-top: 1px solid #334884;
+    background: transparent;
+}
+
+QFrame#slideOverSheet {
+    border: 1px solid #65E8FF;
+    background: #101936;
+}
+
+QLabel#sheetTitle {
+    color: #F7FBFF;
+    font-size: 18px;
+    font-weight: 850;
+}
+
+QLabel#sheetSubtitle,
+QLabel#sheetStatus {
+    color: #B8C6E8;
+}

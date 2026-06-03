@@ -1,0 +1,25 @@
+{
+  "gameId": "zzz",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "gearSets": [
+    {
+      "gearSetId": "swing_jazz",
+      "gameId": "zzz",
+      "displayName": "Swing Jazz",
+      "setType": "Drive Disc",
+      "effects": ["Energy support", "Team support"],
+      "compatibleTags": ["support", "energy"]
+    },
+    {
+      "gearSetId": "shockstar_disco",
+      "gameId": "zzz",
+      "displayName": "Shockstar Disco",
+      "setType": "Drive Disc",
+      "effects": ["Impact support", "Daze support"],
+      "compatibleTags": ["stun", "daze", "impact"]
+    }
+  ]
+}

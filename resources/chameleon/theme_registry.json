@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "default_pack_id": "livegame_default",
+  "packs": [
+    {
+      "pack_id": "genshin_hu_tao",
+      "game_id": "genshin_impact",
+      "canonical_title": "Genshin Impact",
+      "signature_character": "Hu Tao",
+      "artwork_paths": [
+        ":/chameleon/characters/genshin_impact_hu_tao/portrait.png"
+      ],
+      "fallback_artwork_path": ":/chameleon/characters/genshin_impact_hu_tao/static.png",
+      "title_text": "HU TAO",
+      "subtitle_text": "GENSHIN IMPACT",
+      "motif_family": "lantern_sway",
+      "accent": {
+        "primary": "#d9807b",
+        "secondary": "#ffc2b1",
+        "highlight": "#ffe3da",
+        "rim": "#ffc6be",
+        "plaque_start": "#2b1624",
+        "plaque_end": "#6b2d41",
+        "text_primary": "#fff7f2",
+        "text_secondary": "#ffd6ca",
+        "mist": "#f6b7bc"
+      },
+      "ambient_glow": {
+        "halo": "#ffd0cf",
+        "aura": "#cc6876",
+        "bloom": "#f6b4a7"
+      },
+      "animation": {
+        "preset_id": "lantern_sway",
+        "loop_duration_ms": 7800,
+        "sway_amplitude": 1.0,
+        "lift_amplitude": 0.85,
+        "glow_pulse_amplitude": 1.1,
+        "mote_orbit_amplitude": 0.95
+      },
+      "performance": {
+        "frame_interval_ms": 100,
+        "reduced_frame_interval_ms": 164,
+        "reduced_motion_scale": 0.5,
+        "allow_static_when_constrained": true
+      }
+    },
+    {
+      "pack_id": "nier_automata_2b",
+      "game_id": "nier_automata",
+      "canonical_title": "NieR: Automata",
+      "signature_character": "2B",
+      "artwork_paths": [
+        ":/chameleon/characters/nier_automata_2b/portrait.png"
+      ],
+      "fallback_artwork_path": ":/chameleon/characters/nier_automata_2b/static.png",
+      "title_text": "2B",
+      "subtitle_text": "NIER: AUTOMATA",
+      "motif_family": "blade_guard",
+      "accent": {
+        "primary": "#b8bcc3",
+        "secondary": "#e4ddd2",
+        "highlight": "#f5efe5",
+        "rim": "#d8d0c2",
+        "plaque_start": "#1d1f25",
+        "plaque_end": "#4a504f",
+        "text_primary": "#f8f4ec",
+        "text_secondary": "#d8d0c2",
+        "mist": "#c7c0b7"
+      },
+      "ambient_glow": {
+        "halo": "#f1e7d7",
+        "aura": "#8d928f",
+        "bloom": "#d9d3c7"
+      },
+      "animation": {
+        "preset_id": "blade_guard",
+        "loop_duration_ms": 8200,
+        "sway_amplitude": 0.55,
+        "lift_amplitude": 0.45,
+        "glow_pulse_amplitude": 0.7,
+        "mote_orbit_amplitude": 0.4
+      },
+      "performance": {
+        "frame_interval_ms": 96,
+        "reduced_frame_interval_ms": 172,
+        "reduced_motion_scale": 0.42,
+        "allow_static_when_constrained": true
+      }
+    },
+    {
+      "pack_id": "wuthering_waves_rover_female",
+      "game_id": "wuthering_waves",
+      "canonical_title": "Wuthering Waves",
+      "signature_character": "Rover (Female)",
+      "artwork_paths": [
+        ":/chameleon/characters/wuthering_waves_rover_female/portrait.png"
+      ],
+      "fallback_artwork_path": ":/chameleon/characters/wuthering_waves_rover_female/static.png",
+      "title_text": "FEMALE ROVER",
+      "subtitle_text": "WUTHERING WAVES",
+      "motif_family": "ember_drift",
+      "accent": {
+        "primary": "#7893a7",
+        "secondary": "#c2d4de",
+        "highlight": "#edf7fb",
+        "rim": "#9db3c0",
+        "plaque_start": "#121820",
+        "plaque_end": "#31414e",
+        "text_primary": "#f5fafc",
+        "text_secondary": "#bfd0da",
+        "mist": "#88a1b0"
+      },
+      "ambient_glow": {
+        "halo": "#d8ebf3",
+        "aura": "#5f8595",
+        "bloom": "#adc9d5"
+      },
+      "animation": {
+        "preset_id": "ember_drift",
+        "loop_duration_ms": 7600,
+        "sway_amplitude": 0.9,
+        "lift_amplitude": 0.75,
+        "glow_pulse_amplitude": 1.0,
+        "mote_orbit_amplitude": 0.8
+      },
+      "performance": {
+        "frame_interval_ms": 100,
+        "reduced_frame_interval_ms": 168,
+        "reduced_motion_scale": 0.48,
+        "allow_static_when_constrained": true
+      }
+    },
+    {
+      "pack_id": "seven_deadly_sins_origin_default",
+      "game_id": "seven_deadly_sins_origin",
+      "canonical_title": "The Seven Deadly Sins: Origin",
+      "signature_character": "default",
+      "artwork_paths": [
+        ":/chameleon/characters/seven_deadly_sins_origin_default/portrait.png"
+      ],
+      "fallback_artwork_path": ":/chameleon/characters/seven_deadly_sins_origin_default/portrait.png",
+      "title_text": "DEFAULT",
+      "subtitle_text": "THE SEVEN DEADLY SINS: ORIGIN",
+      "motif_family": "royal_aura",
+      "accent": {
+        "primary": "#d7aa63",
+        "secondary": "#f7dfb0",
+        "highlight": "#fff3d7",
+        "rim": "#f2c883",
+        "plaque_start": "#241629",
+        "plaque_end": "#6e3d52",
+        "text_primary": "#fffaf2",
+        "text_secondary": "#f2d7aa",
+        "mist": "#d7b07d"
+      },
+      "ambient_glow": {
+        "halo": "#ffe4b8",
+        "aura": "#b86e5a",
+        "bloom": "#f0bc83"
+      },
+      "animation": {
+        "preset_id": "royal_aura",
+        "loop_duration_ms": 8000,
+        "sway_amplitude": 0.72,
+        "lift_amplitude": 0.6,
+        "glow_pulse_amplitude": 0.92,
+        "mote_orbit_amplitude": 0.62
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "sourceType": "seed",
+  "lastUpdated": "2026-05-03",
+  "games": [
+    {
+      "gameId": "genshin",
+      "displayName": "Genshin Impact",
+      "supported": true,
+      "adapterType": "genshin",
+      "characterLabel": "Character",
+      "equipmentLabel": "Weapon",
+      "gearSetLabel": "Artifacts",
+      "teamLabel": "Party",
+      "patchVersion": "seed"
+    },
+    {
+      "gameId": "star_rail",
+      "displayName": "Honkai: Star Rail",
+      "supported": true,
+      "adapterType": "star_rail",
+      "characterLabel": "Character",
+      "equipmentLabel": "Light Cone",
+      "gearSetLabel": "Relics / Planar Ornaments",
+      "teamLabel": "Team",
+      "patchVersion": "seed"
+    },
+    {
+      "gameId": "wuthering_waves",
+      "displayName": "Wuthering Waves",
+      "supported": true,
+      "adapterType": "wuthering_waves",
+      "characterLabel": "Resonator",
+      "equipmentLabel": "Weapon",
+      "gearSetLabel": "Echoes / Sonata",
+      "teamLabel": "Team",
+      "patchVersion": "seed"
+    },
+    {
+      "gameId": "zzz",
+      "displayName": "Zenless Zone Zero",
+      "supported": true,
+      "adapterType": "zzz",
+      "characterLabel": "Agent",
+      "equipmentLabel": "W-Engine",
+      "gearSetLabel": "Drive Discs",
+      "teamLabel": "Squad",
+      "patchVersion": "seed"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "gameId": "zzz",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "builds": [
+    {
+      "buildId": "nicole_support_seed",
+      "gameId": "zzz",
+      "characterId": "nicole",
+      "role": "support",
+      "recommendationStatus": "experimental",
+      "patchVersion": "seed",
+      "sourceType": "seed",
+      "lastUpdated": "2026-05-03",
+      "recommendedEquipmentIds": ["the_vault"],
+      "alternativeEquipmentIds": [],
+      "recommendedGearSetIds": ["swing_jazz"],
+      "mainStatPriority": ["Energy Regen", "Ether Damage", "Anomaly Proficiency"],
+      "subStatPriority": ["Energy", "Anomaly Proficiency", "Attack"],
+      "skillPriority": ["Special Attack", "Core Skill", "Chain Attack"],
+      "teamTemplateIds": ["zzz_cunning_hares_seed"],
+      "explanationKeyPoints": ["Support uptime", "Ether debuff value", "Energy flow"],
+      "warnings": ["Seed build requires review."]
+    },
+    {
+      "buildId": "anby_stun_seed",
+      "gameId": "zzz",
+      "characterId": "anby",
+      "role": "stun",
+      "recommendationStatus": "needs_review",
+      "patchVersion": "seed",
+      "sourceType": "seed",
+      "lastUpdated": "2026-05-03",
+      "recommendedEquipmentIds": ["restrained"],
+      "alternativeEquipmentIds": ["demara_battery_mark_ii"],
+      "recommendedGearSetIds": ["shockstar_disco"],
+      "mainStatPriority": ["Impact", "Electric Damage", "Crit"],
+      "subStatPriority": ["Impact", "Crit Rate", "Attack"],
+      "skillPriority": ["Basic Attack", "Special Attack", "Core Skill"],
+      "teamTemplateIds": ["zzz_cunning_hares_seed"],
+      "explanationKeyPoints": ["Daze pressure", "Electric stun role", "Impact scaling"],
+      "warnings": ["Seed build is not official."]
+    }
+  ]
+}

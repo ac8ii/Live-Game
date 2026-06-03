@@ -1,0 +1,35 @@
+{
+  "gameId": "genshin",
+  "patchVersion": "seed",
+  "lastUpdated": "2026-05-03",
+  "sourceType": "seed",
+  "recommendationStatus": "experimental",
+  "characters": [
+    {
+      "characterId": "xiangling",
+      "gameId": "genshin",
+      "displayName": "Xiangling",
+      "rarity": 4,
+      "elementOrAttribute": "Pyro",
+      "weaponOrClass": "Polearm",
+      "factionOrRegion": "Liyue",
+      "roles": ["off-field dps", "pyro applicator"],
+      "tags": ["pyro", "burst", "off-field", "polearm"],
+      "releasePatch": "1.0",
+      "dataStatus": "seed"
+    },
+    {
+      "characterId": "nahida",
+      "gameId": "genshin",
+      "displayName": "Nahida",
+      "rarity": 5,
+      "elementOrAttribute": "Dendro",
+      "weaponOrClass": "Catalyst",
+      "factionOrRegion": "Sumeru",
+      "roles": ["support", "dendro applicator"],
+      "tags": ["dendro", "elemental mastery", "support", "catalyst"],
+      "releasePatch": "3.2",
+      "dataStatus": "seed"
+    }
+  ]
+}
